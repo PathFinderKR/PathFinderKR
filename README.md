@@ -1,1 +1,1 @@
-# Towards accelerated computing.
+Towards accelerated computing.
